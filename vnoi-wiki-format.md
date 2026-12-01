@@ -2,7 +2,7 @@
 title: Hướng dẫn viết bài trên VNOI Wiki
 description: 
 published: true
-date: 2026-08-16T16:03:00.191Z
+date: 2026-12-01T10:03:44.040Z
 tags: 
 editor: markdown
 dateCreated: 2026-08-16T04:54:50.473Z
@@ -14,7 +14,7 @@ dateCreated: 2026-08-16T04:54:50.473Z
 
 ## Yêu cầu chung
 
-Bài viết cần được viết dưới dạng tập tin [markdown](https://www.markdownguide.org/), khuyến khích sử dụng công cụ [HackMD](https://homepage.hackmd.io/) để thuận tiện cho việc chia sẻ tập tin và các giai đoạn hiệu đính bài viết.
+Bài viết cần được viết dưới dạng tập tin [markdown](https://www.markdownguide.org/), khuyến khích sử dụng công cụ [HackMD](https://homepage.hackmd.io/) hoặc [VNOI Editor](https://editor.vnoi.info/) để thuận tiện cho việc chia sẻ tập tin và các giai đoạn hiệu đính bài viết.
 
 ## Trình bày
 
