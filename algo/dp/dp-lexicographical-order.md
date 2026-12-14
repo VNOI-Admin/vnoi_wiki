@@ -2,7 +2,7 @@
 title: Quy hoạch động thứ tự từ điển
 description: 
 published: true
-date: 2026-12-14T14:42:25.626Z
+date: 2026-12-14T14:49:26.555Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-14T14:42:25.626Z
@@ -518,14 +518,8 @@ $$
 $$
 <!-- - Nếu trạng thái của ta đang là $DP(i, j)$ với $j=C[i]$, ta chọn phần tử $C[i+1]$: -->
 - Nếu trạng thái của ta đang là $\texttt{DP}(i, j)$, ta có công thức chuyển trạng thái:
-    + Trường hợp $1$, chọn $C[i+1]=j-1$ (nếu $j \ne 0$):
-$$
-\texttt{DP}(i, j) \mathrel{+=} \texttt{DP}(i+1, j-1)
-$$
-    + Trường hợp $2$, chọn $C[i+1]=j+1$:
-$$
-\texttt{DP}(i, j) \mathrel{+=} \texttt{DP}(i+1, j+1)
-$$
+	- Trường hợp $1$, chọn $C[i+1]=j-1$ (nếu $j \ne 0$): $\texttt{DP}(i, j) \mathrel{+=} \texttt{DP}(i+1, j-1)$.
+	- Trường hợp $2$, chọn $C[i+1]=j+1$: $\texttt{DP}(i, j) \mathrel{+=} \texttt{DP}(i+1, j+1)$.
 
 **Xây dựng hàm QHĐ:**
 ```cpp=
@@ -701,15 +695,8 @@ $$
 <!-- - Nếu $i=N$ thì trả về $1$ nếu $(deg=k$ và $cur=0)$, tương ứng với đã điền đủ $N$ ký tự cho dãy ngoặc, và dãy ngoặc có cấp là $k$. -->
 - Trường hợp cơ sở: nếu $i=N$ thì trả về $1$ nếu $(\texttt{deg}=k$ và $\texttt{cur}=0)$, tương ứng trạng thái dãy ngoặc đúng đã điền đủ $N$ ký tự và có cấp là $K$.
 - Chuyển trạng thái:
-    - Trường hợp $1$, mở thêm một ngoặc mở, $s[i+1] = \texttt{'('}$:
-$$
-\texttt{DP}(i, \texttt{deg}, \texttt{cur}) \mathrel{+=} \texttt{DP}(i+1, \max(\texttt{cur}+1, \texttt{deg}), \texttt{cur}+1)
-$$
-    - Trường hợp $2$, nếu $\texttt{cur}>0$ tức trong Stack đang còn ngoặc mở $\texttt{'('}$, ta có thể thêm một ngoặc đóng, $s[i+1] = \texttt{')'}$:
-<!-- $$ cur'=cur-1$$ -->
-$$
-\texttt{DP}(i, \texttt{deg}, \texttt{cur}) \mathrel{+=} \texttt{DP}(i+1, \texttt{deg}, \texttt{cur}-1)
-$$
+	- Trường hợp $1$, mở thêm một ngoặc mở, $s[i+1] = \texttt{`('}$: $\texttt{DP}(i, \texttt{deg}, \texttt{cur}) \mathrel{+=} \texttt{DP}(i+1, \max(\texttt{cur}+1, \texttt{deg}), \texttt{cur}+1)$.
+  - Trường hợp $2$, nếu $\texttt{cur} > 0$ tức trong Stack đang còn ngoặc mở $\texttt{`('}$, ta có thể thêm một ngoặc đóng, $s[i+1] = \texttt{`)'}$: $\texttt{DP}(i, \texttt{deg}, \texttt{cur}) \mathrel{+=} \texttt{DP}(i+1, \texttt{deg}, \texttt{cur}-1)$
 
 
 
