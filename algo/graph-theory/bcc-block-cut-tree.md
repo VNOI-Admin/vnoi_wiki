@@ -2,7 +2,7 @@
 title: Thành phần song liên thông đỉnh và Block-Cut Tree
 description: 
 published: true
-date: 2026-12-16T13:30:32.315Z
+date: 2026-12-16T14:40:50.841Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-16T13:30:32.315Z
@@ -16,6 +16,25 @@ Tác giả:
 Reviewer:
 - Nguyễn Viết Tưởng - Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM.
 - Nguyễn Tấn Minh - Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM.
+
+<!-- > **Mục lục**
+
+- [Giới thiệu](#Giới-thiệu)
+- [Kiến thức cần biết](#Kiến-thức-cần-biết)
+- [Định nghĩa](#Định-nghĩa)
+- [Bài toán mở đầu](#Bài-toán-mở-đầu)
+- [Ý tưởng](#Ý-tưởng)
+  - [Tiền xử lí](#Tiền-xử-lí)
+  - [Xây dựng Block-Cut Tree](#Xây-dựng-Block-Cut-Tree)
+  - [Tính chất](#Tính-chất)
+- [Ví dụ](#Ví-dụ)
+- [Mở rộng](#Mở-rộng)
+- [Phụ lục](#Phụ-lục)
+  - [Tài liệu tham khảo](#Tài-liệu-tham-khảo)
+  - [Bài tập ứng dụng](#Bài-tập-ứng-dụng)
+
+--- -->
+[toc]
 
 ## Giới thiệu
 
@@ -43,7 +62,7 @@ Trong bài viết này các đỉnh sẽ được đánh số từ $1$.
 
 ## Thành phần song liên thông đỉnh
 
-Trước khi đến với block-cut tree, ta sẽ tìm hiểu nhanh về cách liệt kê các thành phân song liên thông đỉnh trên một đồ thị.
+Trước khi đến với block-cut tree, ta sẽ tìm hiểu nhanh về cách liệt kê các thành phần song liên thông đỉnh trên một đồ thị.
 
 ### Bài toán: [Library Checker - Biconnected Components](https://judge.yosupo.jp/problem/biconnected_components)
 
@@ -173,7 +192,7 @@ Sau đây là hoạt ảnh minh họa quá trình nén đồ thị thành Block-
 
 Sau khi nén đồ thị, Block-cut Tree có hình dạng như sau:
 
-![bct_before_after](https://hackmd.io/_uploads/SyJAwXnk7e.png)
+![bct_before_after.png](/algo/graph/bcc-blockcut/bct_before_after.png)
 
 ### Tính chất
 
@@ -782,7 +801,7 @@ int main(){
 Nếu như **Block-Cut Tree** dựa trên TPSLT và đỉnh khớp thì **Bridge Tree** lại dựa trên 2-Edge-Connected Component (thành phần song liên thông cạnh) và cầu.
 
 **Ví dụ cho Bridge Tree với đồ thị ban đầu:**
-![bridge_tree](https://hackmd.io/_uploads/rySuRzn17x.png)
+![bridge_tree.png](/algo/graph/bcc-blockcut/bridge_tree.png)
 
 ---
 
