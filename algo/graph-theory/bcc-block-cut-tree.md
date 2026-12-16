@@ -2,7 +2,7 @@
 title: Thành phần song liên thông đỉnh và Block-Cut Tree
 description: 
 published: true
-date: 2026-12-16T14:40:50.841Z
+date: 2026-12-16T14:41:27.388Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-16T13:30:32.315Z
@@ -16,25 +16,6 @@ Tác giả:
 Reviewer:
 - Nguyễn Viết Tưởng - Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM.
 - Nguyễn Tấn Minh - Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM.
-
-<!-- > **Mục lục**
-
-- [Giới thiệu](#Giới-thiệu)
-- [Kiến thức cần biết](#Kiến-thức-cần-biết)
-- [Định nghĩa](#Định-nghĩa)
-- [Bài toán mở đầu](#Bài-toán-mở-đầu)
-- [Ý tưởng](#Ý-tưởng)
-  - [Tiền xử lí](#Tiền-xử-lí)
-  - [Xây dựng Block-Cut Tree](#Xây-dựng-Block-Cut-Tree)
-  - [Tính chất](#Tính-chất)
-- [Ví dụ](#Ví-dụ)
-- [Mở rộng](#Mở-rộng)
-- [Phụ lục](#Phụ-lục)
-  - [Tài liệu tham khảo](#Tài-liệu-tham-khảo)
-  - [Bài tập ứng dụng](#Bài-tập-ứng-dụng)
-
---- -->
-[toc]
 
 ## Giới thiệu
 
