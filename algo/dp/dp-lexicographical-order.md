@@ -2,7 +2,7 @@
 title: Quy hoạch động thứ tự từ điển
 description: 
 published: true
-date: 2026-12-14T14:49:26.555Z
+date: 2026-12-17T04:30:25.678Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-14T14:42:25.626Z
@@ -147,7 +147,7 @@ Thứ hạng của hoán vị $=$ số nút lá nằm bên trái nó $+$ $1$.
 
 Với $n=12$ thì số hoán vị cần phải liệt kê đã lên đến $12! \approx 5 \times 10^{8}$. Còn với $n=20$ thì việc liệt kê hết các hoán vị gần như là điều không thể!
 
-## Quy hoạch đọng thứ tự từ điển
+## Quy hoạch động thứ tự từ điển
 
 <!-- Nhận xét rằng, các hoán vị có chung một tiền tố sẽ nằm liên tiếp nhau trong thứ tự từ điển. -->
 
