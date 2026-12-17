@@ -2,7 +2,7 @@
 title: Quy hoạch động thứ tự từ điển
 description: 
 published: true
-date: 2026-12-17T04:30:25.678Z
+date: 2026-12-17T08:01:32.498Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-14T14:42:25.626Z
@@ -16,7 +16,8 @@ Tác giả:
 Reviewer:
 - Phạm Vũ Phương - Trường Đại học Bách khoa Hà Nội.
 - Hồ Văn Thế - Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM.
-- Nguyễn Tấn Minh - Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM
+- Nguyễn Tấn Minh - Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM.
+- Nguyễn Tấn Minh - The Chinese University of Hong Kong.
 
 ## Giới thiệu
 
