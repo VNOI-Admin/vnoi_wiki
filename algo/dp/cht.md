@@ -2,7 +2,7 @@
 title: Kĩ thuật Bao lồi (Convex Hull Trick)
 description: 
 published: true
-date: 2024-12-24T15:15:11.019Z
+date: 2026-12-18T08:31:16.959Z
 tags: 
 editor: markdown
 dateCreated: 2024-12-24T15:06:18.818Z
@@ -231,9 +231,9 @@ int main() {
     // Ban đầu, đường thẳng tốt nhất có thể là
     // bất kỳ đường thẳng nào trong trong bao lồi
     ptr = 0;
-    for (int i = 0; i < n; ++i) {
+    for (int i = 0; i < cnt; ++i) {
         cost = query(p[i].first);
-        if (i < n - 1)
+        if (i < cnt - 1)
             add(p[i + 1].second, cost);
     }
     cout << cost << '\n';
